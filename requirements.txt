@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+pandas
+ollama
+e2b-code-interpreter
+python-multipart
+python-dotenv
